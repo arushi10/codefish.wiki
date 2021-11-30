@@ -1,5 +1,5 @@
 # Management Plan
-
+## [Detailed Contributing Guidelines on Google Docs](https://docs.google.com/document/d/106fwMxo-eivfQM1rF8qiHmfHR1w4IVHllsoHNcvz63Q/edit?usp=sharing)
 ### **Pull Request:** 
 
 Pull requests let you tell others about changes you've pushed to a branch in a repository on GitHub. Once a pull request is opened, you can discuss and review the potential changes with collaborators and add follow-up commits before your changes are merged into the base branch.
@@ -12,7 +12,7 @@ Pull requests let you tell others about changes you've pushed to a branch in a r
 * Commits appear in chronological order within your pull request and the changes will be visible in the "Files changed" tab
 * Contributors can review your proposed changes, add review comments, contribute to the pull request discussion, and even add commits to the pull request
 * After you are done making changes, you can merge the pull request
-[Here is a detailed link with exact instructions on how to make a pull request.](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
+* [Here is a detailed link with exact instructions on how to make a pull request.](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
 
 ### Branches: 
 Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository.
@@ -23,4 +23,5 @@ Branches allow you to develop features, fix bugs, or safely experiment with new 
 * Can work on a new branch in isolation from changes that other people are making to the repository.
 * Must have write access to the repository to create a branch, open a pull request, or delete and restore branches in a pull request.
 * When you are done with your work, open a pull request to merge the changes in the current branch (the head branch) into another branch (the base branch).
-* After the pull request is merged, delete the head branch,
+* After the pull request is merged, delete the head branch.
+
