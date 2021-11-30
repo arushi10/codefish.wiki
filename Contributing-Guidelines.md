@@ -1,6 +1,8 @@
 # Management Plan
 
-### **Pull Request:** Pull requests let you tell others about changes you've pushed to a branch in a repository on GitHub. Once a pull request is opened, you can discuss and review the potential changes with collaborators and add follow-up commits before your changes are merged into the base branch.
+### **Pull Request:** 
+
+Pull requests let you tell others about changes you've pushed to a branch in a repository on GitHub. Once a pull request is opened, you can discuss and review the potential changes with collaborators and add follow-up commits before your changes are merged into the base branch.
 
 ### **About Pull Requests:**
 * Create pull requests on GitHub.com, with GitHub Desktop, in Codespaces, on GitHub for mobile, and when using GitHub CLI
@@ -11,3 +13,14 @@
 * Contributors can review your proposed changes, add review comments, contribute to the pull request discussion, and even add commits to the pull request
 * After you are done making changes, you can merge the pull request
 [Here is a detailed link with exact instructions on how to make a pull request.](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
+
+### Branches: 
+Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository.
+
+### About Branches:
+* Always create branches from existing branches.
+* Might create a new branch from the default branch of your repository.
+* Can work on a new branch in isolation from changes that other people are making to the repository.
+* Must have write access to the repository to create a branch, open a pull request, or delete and restore branches in a pull request.
+* When you are done with your work, open a pull request to merge the changes in the current branch (the head branch) into another branch (the base branch).
+* After the pull request is merged, delete the head branch,
