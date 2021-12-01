@@ -1,1 +1,1 @@
-deployment
+We will be using AWS (Amazon Web Services) to deploy our website.
