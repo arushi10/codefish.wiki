@@ -34,15 +34,9 @@ Option 1
 * we will be using AWS (Amazon Web Services) to deploy our website
 * we need to research how to deploy on AWS
 
-
-## Update Frequency
-* 
-
-
-  How frequently do you plan to update your deployment? 
-Deployment should be updated weekly in order to ensure site functionality is remaining and in standard as what was intended with at of deployment
- Do you plan to deploy from multiple branches or forks?
-No, we only plan to deploy the codfish repo and not any other branches or forks.
+## Deployment Details
+* deployment should be updated weekly in order to ensure site functionality is remaining and in standard as what was intended with at of deployment
+* we only plan to deploy the codfish repo and not any other branches or forks
 
 ## Final plan(steps)
 
