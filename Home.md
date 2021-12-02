@@ -2,6 +2,6 @@
 
 ## Table of Contents:
 1. Policies
-2. Contributing Guidelines
+2. [Contributing Guidelines](https://github.com/arushi10/codefish/wiki/Contributing-Guidelines)
 3. [Deployment](https://github.com/arushi10/codefish/wiki/Deployment)
 
