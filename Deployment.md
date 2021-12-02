@@ -1,4 +1,17 @@
 # Deployment
+## Deployment option(notes from meeting)
+Option 1
+*AWS- Amazon Web services provide the opportunity to have a cloud server(ec2) which enables us to deploy website through it 
+*AWS is free for a year with credit card swipe
+*Option 2
+*Raspberry pi canakit (More for electrical things )
+*Around 130 dollars and allows us to deploy website on the raspberry pi
+*CanaKit Raspberry Pi 4 4GB Starter PRO Kit - 4GB RAM 
+*Better quality option:
+*CanaKit Raspberry Pi 4 8GB Extreme Kit - 128GB Edition (8GB RAM) 
+
+
+
 
 ## Purpose
 * deployment connects our website to the internet by placing it on web servers
@@ -9,8 +22,14 @@
 * we will be using AWS (Amazon Web Services) to deploy our website
 * we need to research how to deploy on AWS
 
+
 ## Update Frequency
 * 
 
 
 Did you deploy last Trimester?  Any success stories?  Do you understand need for deployment?  What do you need to get started?  AWS or RPi?  How frequently do you plan to update your deployment?  Do you plan to deploy from multiple branches or forks?
+
+
+## Final plan(steps)
+
+1) Purchase aws free subscription with credit card info and use its ec2w instance for deployment
