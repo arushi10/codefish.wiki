@@ -6,4 +6,5 @@
 3. [Deployment](https://github.com/arushi10/codefish/wiki/Deployment)
 4. [Brainwrite](https://github.com/arushi10/codefish/wiki/Brainwrite)
 5. [Design](https://github.com/arushi10/codefish/wiki/Design)
+6. [Technicals](https://github.com/arushi10/codefish/wiki/Technicals)
 
