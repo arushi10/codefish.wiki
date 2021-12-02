@@ -27,8 +27,10 @@ Option 1
 * 
 
 
-Did you deploy last Trimester?  Any success stories?  Do you understand the need for deployment?  What do you need to get started?  AWS or RPi?  How frequently do you plan to update your deployment?  Do you plan to deploy from multiple branches or forks?
-
+  How frequently do you plan to update your deployment? 
+Deployment should be updated weekly in order to ensure site functionality is remaining and in standard as what was intended with at of deployment
+ Do you plan to deploy from multiple branches or forks?
+No, we only plan to deploy the codfish repo and not any other branches or forks.
 
 ## Final plan(steps)
 
