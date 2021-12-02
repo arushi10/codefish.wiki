@@ -47,3 +47,10 @@ Option 1
 5) add tags for volume to simplify future identification
 6) Configure security group(firewall rules that control the traffic for your instance)- Set specific rules in order to allow traffic to your destination safely. 
 7) Finally review the instance launch
+
+
+
+Weekly Deployment plan
+
+-All team members should have weeks of work committed by 8 pm pacific standard time on Thursday so deployment officers can deploy before Friday morning.
+- All team members will have access to and understanding of deployment in case of an emergency
