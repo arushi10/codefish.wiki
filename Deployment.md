@@ -18,6 +18,13 @@ Option 1
 
 
 
+[Instance deployed successfully on AWS](https://docs.google.com/document/d/10wepl_Iscy4-3Dm0zH1F8QJ-ssAvD_CKJSq3lWPOdTY/edit?usp=sharing)
+
+
+
+
+
+
 ## Purpose
 * deployment connects our website to the internet by placing it on web servers
 * other people can view your website on different devices
