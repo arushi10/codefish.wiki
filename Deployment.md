@@ -27,9 +27,16 @@ Option 1
 * 
 
 
-Did you deploy last Trimester?  Any success stories?  Do you understand need for deployment?  What do you need to get started?  AWS or RPi?  How frequently do you plan to update your deployment?  Do you plan to deploy from multiple branches or forks?
+Did you deploy last Trimester?  Any success stories?  Do you understand the need for deployment?  What do you need to get started?  AWS or RPi?  How frequently do you plan to update your deployment?  Do you plan to deploy from multiple branches or forks?
 
 
 ## Final plan(steps)
 
-1) Purchase aws free subscription with credit card info and use its ec2w instance for deployment
+1) Purchase aws free subscription with credit card info and launch its ec2w instance for deployment
+2) Choose a free tier instance 
+3) Configure instance detail stick launch single instance of the AMI using the default
+4) Launch the instance with 8GB of storage once the storage stick is added with the default
+5) add tags for volume to simplify future identification
+6) Configure security group(firewall rules that control the traffic for your instance)- 
+Set specific rules in order to allow traffic to your destination safely. 
+7) Finally review the instance launch
