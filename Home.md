@@ -1,1 +1,4 @@
-Welcome to the codefish wiki!
+Welcome to the Codefish Wiki!
+
+Table of Contents:
+
