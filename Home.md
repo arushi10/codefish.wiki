@@ -1,10 +1,11 @@
 # Welcome to the Codefish Wiki!
 
 ## Table of Contents:
-1. [Policies](https://github.com/arushi10/codefish/wiki/Policies)
-2. [Contributing Guidelines](https://github.com/arushi10/codefish/wiki/Contributing-Guidelines)
-3. [Deployment](https://github.com/arushi10/codefish/wiki/Deployment)
-4. [Brainwrite](https://github.com/arushi10/codefish/wiki/Brainwrite)
-5. [Design](https://github.com/arushi10/codefish/wiki/Design)
-6. [Technicals](https://github.com/arushi10/codefish/wiki/Technicals)
+1. [Brainwrite](https://github.com/arushi10/codefish/wiki/Brainwrite) 
+2. [Technicals](https://github.com/arushi10/codefish/wiki/Technicals)
+3. [Wireframe](https://github.com/arushi10/codefish/wiki/Wireframes)
+4. [Policies](https://github.com/arushi10/codefish/wiki/Policies)
+5. [Contributing Guidelines](https://github.com/arushi10/codefish/wiki/Contributing-Guidelines)
+6. [Deployment](https://github.com/arushi10/codefish/wiki/Deployment)
+7. [Design](https://github.com/arushi10/codefish/wiki/Design) 
 
