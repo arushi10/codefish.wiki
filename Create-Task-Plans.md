@@ -1,12 +1,17 @@
 New Tentative Ideas for Create Task:
+
+
 _Arushi_
 * Math website - every page is a different math topic (ex: integration, differentiation, etc), math problems, quizzes, signup page for tutoring, create account, desmos graph (API) 
 * Math teacher can be sponsor
 games
+
 _Prisha_
 * Video game archive, shows data about top games and recommendations based on games liked in the past
 * There can also be a few games on the site as well just for users to interact with
 * Sponsor tbd but definitely someone who likes video games.
+
+
 _Aryan_
 * Timer via api to allow for knowing the time
 * Calendar api to keep track of schedule and organization
