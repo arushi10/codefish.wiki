@@ -8,4 +8,5 @@
 5. [Contributing Guidelines](https://github.com/arushi10/codefish/wiki/Contributing-Guidelines)
 6. [Deployment](https://github.com/arushi10/codefish/wiki/Deployment)
 7. [Design](https://github.com/arushi10/codefish/wiki/Design) 
+8. [Create Task Plans](https://github.com/arushi10/codefish/wiki/Create-Task-Plans)
 
