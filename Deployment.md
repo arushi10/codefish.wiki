@@ -15,7 +15,7 @@ Option 1
 *Better quality option:
 *CanaKit Raspberry Pi 4 8GB Extreme Kit - 128GB Edition (8GB RAM) 
 
-[https://github.com/arushi10/codefish/blob/main/static/assets/aws_instance.png|alt=Instance deployed successfully on AWS]
+[[https://github.com/arushi10/codefish/blob/main/static/assets/aws_instance.png|alt=Instance deployed successfully on AWS]]
 
 
 ## Purpose
