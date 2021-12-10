@@ -51,4 +51,6 @@ Option 1
 - Prisha + Saumya: 7pm
 - Aryan: 8pm
 
-##
+## Backup Plan
+- Arushi will deploy if Aryan is absent
+- Vidhi, Saumya, and Prisha will deploy if both are absent
