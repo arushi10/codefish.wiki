@@ -54,3 +54,20 @@ Option 1
 ## Backup Plan
 - Arushi will deploy if Aryan is absent
 - Vidhi, Saumya, and Prisha will deploy if both are absent
+
+Details on pulling from git and updating deployment for any group member
+1) Log into AWS with email: emailaryantoday@gmail.com
+2)Password is Aryan12Arush
+3) Now open instance and click instance id
+4) Select connect and it will open the console
+5) In console Run these commands step by step-
+
+cd ~/codefish
+
+source homesite/bin/activate
+
+sudo systemctl start homesite.service
+
+git pull
+
+6) Now open the website on a domain and ensure it is updated
