@@ -1,3 +1,6 @@
+
+
+
 pi@raspberrypi:~ $ sudo nano /etc/nginx/sites-available/homesite
 
 server {
