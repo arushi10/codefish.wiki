@@ -9,5 +9,5 @@
 6. [Deployment](https://github.com/arushi10/codefish/wiki/Deployment)
 7. [Design](https://github.com/arushi10/codefish/wiki/Design) 
 8. [Create Task Plans](https://github.com/arushi10/codefish/wiki/Create-Task-Plans)
-9.[Nginx config](https://github.com/arushi10/codefish/wiki/Nginx config)
-10.[Service config](https://github.com/arushi10/codefish/wiki/Service config)
+9. [Nginx config](https://github.com/arushi10/codefish/wiki/Nginxconfig)
+10. [Service config](https://github.com/arushi10/codefish/wiki/Serviceconfig)
