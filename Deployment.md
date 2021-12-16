@@ -63,11 +63,14 @@ Details on pulling from git and updating deployment for any group member
 5) In console Run these commands step by step-
 
 cd ~/codefish
+git pull
+
+pip install -r requirements.txt
 
 source homesite/bin/activate
 
 sudo systemctl start homesite.service
 
-git pull
+]
 
 6) Now open the website on a domain and ensure it is updated
