@@ -44,3 +44,53 @@ A computational model where the program is broken into smaller operations, some 
 ## Distributed Computing
 Distributed computing is the technique of linking together multiple computer servers over a network into a cluster, to share data and to coordinate processing power. It  consists of multiple software components that are on multiple computers, but run as a single system.
 ![Distributed Computing](https://github.com/arushi10/codefish/blob/main/static/assets/distributed_computing.png)
+
+## Protocol
+An established set of rules that determines how data is transmitted across a network
+![Protocol](https://github.com/arushi10/codefish/blob/main/static/assets/distributed_computing.png)
+
+## TCP/IP
+TCP/IP model is made of 4 layers
+They meet at the internet layer
+TCP MODEL
+Several protocols in the link/network access layer (includes ethernet, wifi, etc.)
+Several protocols in transport/application layer (includes TCP, UDP, HTTP)
+Protocols meet at internet layer, which involves IP
+Last layer is network access: focuses on hardware, ethernet cables, and network interface cards (with each network interface)
+
+## HTTP
+DNS (Domain Name System) → begins with “https://”
+The browser = application → http is anything in the browser
+
+2 major things are happening when you type into a browser: you’re making a request and you’re expecting a response
+
+## GET
+Makes database queries that do not involve updating on the server side
+
+## POST
+Diagnostic testing sequence that a computer runs to determine if necessary hardware are working correctly
+
+## Library
+List of items that can be referenced in the programming code
+
+EX: import random
+number = random.randint(1, 100)
+
+## Dependencies
+Essential piece of code that is vital for code to work
+
+EX: Need main.py file to run routed pages on the website
+
+## Import
+Bring a file from one program into the one you are using
+
+EX: import random
+
+## Web API
+(application programming interface) used for building and integrating application software
+
+EX: Used in about us pages (referenced main.py to fetch data and ran the code using data that was fetched)
+
+## REST
+Representational State Transfer, Client is sending request to server, server is giving information at that time (what is the state of data?, that data is sent back)
+
