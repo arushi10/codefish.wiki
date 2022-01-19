@@ -47,7 +47,7 @@ Distributed computing is the technique of linking together multiple computer ser
 
 ## Protocol
 An established set of rules that determines how data is transmitted across a network
-![Protocol](https://github.com/arushi10/codefish/blob/main/static/assets/distributed_computing.png)
+![Protocol](https://github.com/arushi10/codefish/blob/main/static/assets/Protocol.png)
 
 ## TCP/IP
 TCP/IP model is made of 4 layers
@@ -57,18 +57,23 @@ Several protocols in the link/network access layer (includes ethernet, wifi, etc
 Several protocols in transport/application layer (includes TCP, UDP, HTTP)
 Protocols meet at internet layer, which involves IP
 Last layer is network access: focuses on hardware, ethernet cables, and network interface cards (with each network interface)
+![TCPIP](https://github.com/arushi10/codefish/blob/main/static/assets/TCPIP.png)
 
 ## HTTP
 DNS (Domain Name System) → begins with “https://”
 The browser = application → http is anything in the browser
 
 2 major things are happening when you type into a browser: you’re making a request and you’re expecting a response
+![HTTP](https://github.com/arushi10/codefish/blob/main/static/assets/Http.jpg)
 
 ## GET
 Makes database queries that do not involve updating on the server side
 
+![GET](https://github.com/arushi10/codefish/blob/main/static/assets/Post.png)
+
 ## POST
 Diagnostic testing sequence that a computer runs to determine if necessary hardware are working correctly
+![POST](https://github.com/arushi10/codefish/blob/main/static/assets/Post.png)
 
 ## Library
 List of items that can be referenced in the programming code
@@ -93,4 +98,6 @@ EX: Used in about us pages (referenced main.py to fetch data and ran the code us
 
 ## REST
 Representational State Transfer, Client is sending request to server, server is giving information at that time (what is the state of data?, that data is sent back)
+
+![REST](https://github.com/arushi10/codefish/blob/main/static/assets/REST.png)
 
