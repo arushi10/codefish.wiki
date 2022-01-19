@@ -11,4 +11,5 @@
 8. [Create Task Plans](https://github.com/arushi10/codefish/wiki/Create-Task-Plans)
 9. [Nginx config](https://github.com/arushi10/codefish/wiki/Nginxconfig)
 10. [Service config](https://github.com/arushi10/codefish/wiki/Serviceconfig)
-11. [Vocabulary](https://github.com/arushi10/codefish/wiki/Vocabulary)
+11. [Vocabulary - Vidhi and Saumya](https://github.com/arushi10/codefish/wiki/Vocabulary - Vidhi and Saumya)
+12. [Vocabulary - Arushi and Prisha](https://github.com/arushi10/codefish/wiki/Vocabulary - Arushi and Prisha)
