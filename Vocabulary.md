@@ -236,7 +236,7 @@ ex: main.py, app_vidhi.py, app_prisha.py, app_saumya.py, app_arushi.py
 
 ## MVC
 Model, View, Control - Model is the database you are taking data from, View is the data you are viewing (the place where you type values => goes to control), and Control refreshes the page and makes sure page has new users inputted. 
-![MVC] (https://github.com/VidhiKulkarni/codefish/blob/main/static/assets/saumya_images/MVC.JPG)
+![MVC](https://github.com/VidhiKulkarni/codefish/blob/main/static/assets/saumya_images/MVC.JPG)
 
 ## Code Sequence
 A basic algorithm, logical steps carried out in order
@@ -252,17 +252,17 @@ A procedure performs a defined set of instructions, typically receives input par
 
 example found in code: 
 
-def vidhi():
+> def vidhi():
 
-   url = "https://world-clock.p.rapidapi.com/json/utc/now"
+>    url = "https://world-clock.p.rapidapi.com/json/utc/now"
 
-   headers = {
-       'x-rapidapi-host': "world-clock.p.rapidapi.com",
-       'x-rapidapi-key': "b7497e5bbbmsh13875b44b129b4dp1a492fjsnf27f047e11f5"
-   }
+>    headers = {
+>        'x-rapidapi-host': "world-clock.p.rapidapi.com",
+>        'x-rapidapi-key': "b7497e5bbbmsh13875b44b129b4dp1a492fjsnf27f047e11f5"
+>    }
 
-   response = requests.request("GET", url, headers=headers)
-   return render_template("about us/vidhi.html", stats=response.json())
+>    response = requests.request("GET", url, headers=headers)
+>    return render_template("about us/vidhi.html", stats=response.json())
 
 
 ## Procedural Abstraction
