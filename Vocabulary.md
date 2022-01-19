@@ -11,11 +11,11 @@ Base 16 system used to simplify representation of binary
 Binary Digit - Smallest increment of data on a computer
 ![Bit](https://github.com/arushi10/codefish/blob/main/static/assets/bit.png)
 
-##Nibble
+## Nibble
 4 bits
 ![Nibble](https://github.com/arushi10/codefish/blob/main/static/assets/nibble.png)
 
-##Byte
+## Byte
 8 bits -> basic unit of computer storage and processing
 ![Byte](https://github.com/arushi10/codefish/blob/main/static/assets/nibble.png)
 
