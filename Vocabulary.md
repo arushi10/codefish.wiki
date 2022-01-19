@@ -274,3 +274,104 @@ ex: print statement, image.py - used base64 and formatter, logic gates - taking 
 
 
 
+## OOP
+Object Oriented Programming; Organizes code around objects
+
+ex: Palindrome.py, Fibonacci.py
+
+
+
+## Class
+Blueprint of data and functions
+
+ex: class Palindrome:
+
+
+
+## Attribute
+Characteristics of the class that distinguish it from other classes
+
+ex: Person’s attributes -> age, name, height
+
+
+
+## Method
+Specifies how an object will be used
+
+ex: def __init__(self, candidate):
+   # input values
+   self._candidate = candidate  # input string
+
+
+
+## Object
+Collection data structure that has multiple attributes
+
+ex: list = [1, 3, 9, 5, 4, 6, 7, 8, 2]
+
+
+
+## CRUD
+Performs operations in databases - Create, Read, Update, Delete
+
+ex: Crud.html, attendance.html, search.html
+
+
+
+## Sort
+Arranging a list in ascending or descending order
+
+ex: list = [3, 7, 21, 0, 5, 67]
+def sort():
+   list.sort()
+   print(list)
+
+
+
+## Linear Search
+starts at one side of list, goes through term indices in order
+
+ex:
+![LinearSearch](https://github.com/VidhiKulkarni/codefish/blob/database/static/assets/Linear-Search.png)
+
+
+
+## Binary Search
+starts in middle, eliminates half, repeat until element is found or all elements are deleted
+
+ex:
+
+def binary_search(arr, low, high, x):
+
+   if high >= low:
+
+       mid = (high + low) // 2
+
+       if arr[mid] == x:
+           return mid
+
+       elif arr[mid] > x:
+           return binary_search(arr, low, mid - 1, x)
+
+       else:
+           return binary_search(arr, mid + 1, high, x)
+
+   else:
+       return -1
+
+
+arr = [2, 3, 4, 10, 40]
+x = 3
+
+result = binary_search(arr, 0, len(arr) - 1, x)
+
+if result != -1:
+   print("Element is present at index", str(result))
+else:
+   print("Element is not present in array")
+
+if __name__ == "__main__":
+   result
+
+
+
