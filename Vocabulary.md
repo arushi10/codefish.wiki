@@ -5,10 +5,11 @@ Usage of digits 1s and 0s to store data. The binary number 1010 is 10 in decimal
 
 ## Hexadecimal
 Base 16 system used to simplify representation of binary
-![Hexadecimal](https://github.com/arushi10/codefish/blob/main/static/assets/hexadecimal.png)
+[[https://github.com/arushi10/codefish/blob/main/static/assets/bit.png|alt=Wireframe #1]]
 
 ## Bit
 Binary Digit - Smallest increment of data on a computer
+![Hexadecimal](https://github.com/arushi10/codefish/blob/main/static/assets/arushi_images/bit.png)
 [[https://github.com/arushi10/codefish/blob/main/static/assets/bit.png]]
 
 ##Nibble
