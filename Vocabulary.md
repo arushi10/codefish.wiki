@@ -228,7 +228,7 @@ ex: Form in Contact Us Page
 An HTTP response is made by a server to a client. The aim of the response is to provide the client with the resource it requested, or inform the client that the action it requested has been carried out; or else to inform the client that an error occurred in processing its request.
 ![response](https://github.com/VidhiKulkarni/codefish/blob/main/static/assets/saumya_images/response.JPG)
 
-##Blueprints
+## Blueprints
 A blueprint contains a collection of views, templates, and static files. Instead of routing from the main python file, some pages can be routed from different python files. In order to do so, you must import and register the files through the main.py file. You can then add the route to the corresponding python file. The CRUD Blueprint is a collection of Python and HTML files. These files are a used to support Frontend (HTML, JavaScript) and Backend (Python, SQLALchemy). Together these files allow user to store and retrieve data.
 
 ex: main.py, app_vidhi.py, app_prisha.py, app_saumya.py, app_arushi.py
@@ -247,7 +247,8 @@ list.sort()
 print(list)
 
 
-##Procedures/ Functions
+## Procedures and Functions
+
 A procedure performs a defined set of instructions, typically receives input parameters, and returns an output result. A procedure needs to be activated, or called.
 
 example found in code: 
@@ -263,6 +264,7 @@ example found in code:
 
 >    response = requests.request("GET", url, headers=headers)
 >    return render_template("about us/vidhi.html", stats=response.json())
+
 
 
 ## Procedural Abstraction
