@@ -50,12 +50,16 @@ Ex: a variable is an abstraction in a program that holds value
 `hori_flippedImage = img_reference.transpose(Image.FLIP_LEFT_RIGHT)`
 
 ## Lossless Compression
-Lossless → reconstruction of data after compression
+Lossless → reconstruction of data after compression.
+
+Ex: sending emails
 
 ![Lossless](https://github.com/arushi10/codefish/blob/main/static/assets/loseless.png)
 
 ## Lossy Compression
-Lossy compression = losing data → Reduced bits in file
+Lossy compression = losing data → Reduced bits in file. Lower transmission time and less storage space needed.
+
+Ex: sending images
 
 ![Lossy](https://github.com/arushi10/codefish/blob/main/static/assets/lossy.png)
 
