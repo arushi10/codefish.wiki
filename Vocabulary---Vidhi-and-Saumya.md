@@ -55,7 +55,7 @@ A computational model where the program is broken into smaller operations, some 
 ## Distributed Computing
 Distributed computing is the technique of linking together multiple computer servers over a network into a cluster, to share data and to coordinate processing power. It  consists of multiple software components that are on multiple computers, but run as a single system.
 ![Distributed Computing](https://github.com/arushi10/codefish/blob/main/static/assets/distributed_computing.png)
-![distributed computing] (https://github.com/VidhiKulkarni/codefish/blob/b476a5f91319715f714e7cb30fe4fe29ae7bbe7f/static/assets/saumya_images/distributedcomputing.JPG)
+![distrib](https://github.com/arushi10/codefish/blob/main/static/assets/saumya_images/distributedcomputing.JPG)
 
 ## Protocol
 An established set of rules that determines how data is transmitted across a network
