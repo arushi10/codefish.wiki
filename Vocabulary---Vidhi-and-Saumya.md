@@ -35,6 +35,14 @@ Lossless → reconstruction of data after compression
 Lossy compression = losing data → Reduced bits in file
 ![Lossy](https://github.com/arushi10/codefish/blob/main/static/assets/lossy.png)
 
+EX:
+Lossy compression = losing data
+Reduced bits in file
+Lossless → reconstruction of data after compression
+Music file → too high?
+	Eliminated wavelengths, compressed music, doesn't ruin experience
+
+
 ## Computer Network
 A connection of devices that are capable of computing data. They send and share information with each other.
 ![Computer Network](https://github.com/arushi10/codefish/blob/main/static/assets/computer_network.png)
