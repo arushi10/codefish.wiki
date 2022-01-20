@@ -296,7 +296,7 @@ Performs operations in databases - Create, Read, Update, Delete
 
 ex: 
 
-``@app_crud.route('/create/', methods=["POST"])`
+`@app_crud.route('/create/', methods=["POST"])`
 `def create():`
     `"""gets data from form and add it to Users table"""`
     `if request.form:`
@@ -339,9 +339,9 @@ ex:
         `po = user_by_id(userid)`
         `if po is not None:`
             `po.delete()`
-    `return redirect(url_for('crud.crud'))``
+    `return redirect(url_for('crud.crud'))`
 
-`Crud.html, attendance.html, search.html`
+Crud.html, attendance.html, search.html
 
 
 
