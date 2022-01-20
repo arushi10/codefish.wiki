@@ -22,8 +22,6 @@ Binary Digit - Smallest increment of data on a computer
 ## Metadata
 Data describing data. RGB Lab (descriptions of the image data)
 
-![Metadata](https://github.com/VidhiKulkarni/codefish/blob/b476a5f91319715f714e7cb30fe4fe29ae7bbe7f/static/assets/saumya_images/metadata.png)
-
 ![metadataexamples](https://github.com/arushi10/codefish/blob/main/static/assets/saumya_images/metadata.png)
 
 
