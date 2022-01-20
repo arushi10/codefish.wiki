@@ -88,8 +88,8 @@ Diagnostic testing sequence that a computer runs to determine if necessary hardw
 ## Library
 List of items that can be referenced in the programming code
 
-EX: import random
-number = random.randint(1, 100)
+`import random`
+`number = random.randint(1, 100)`
 
 ## Dependencies
 Essential piece of code that is vital for code to work
@@ -140,10 +140,9 @@ Model, View, Control - Model is the database you are taking data from, View is t
 ## Code Sequence
 A basic algorithm, logical steps carried out in order
 
-ex:
-print (list)
-list.sort()
-print(list)
+`print (list)`
+`list.sort()`
+`print(list)`
 
 
 ## Procedures and Functions
@@ -183,7 +182,7 @@ ex: Palindrome.py, Fibonacci.py
 ## Class
 Blueprint of data and functions
 
-ex: class Palindrome:
+`class Palindrome:`
 
 
 
@@ -197,16 +196,16 @@ ex: Person’s attributes -> age, name, height
 ## Method
 Specifies how an object will be used
 
-ex: def __init__(self, candidate):
-   # input values
-   self._candidate = candidate  # input string
+`def __init__(self, candidate):`
+   `# input values`
+   `self._candidate = candidate  # input string`
 
 
 
 ## Object
 Collection data structure that has multiple attributes
 
-ex: list = [1, 3, 9, 5, 4, 6, 7, 8, 2]
+`list = [1, 3, 9, 5, 4, 6, 7, 8, 2]`
 
 
 
@@ -220,10 +219,10 @@ ex: Crud.html, attendance.html, search.html
 ## Sort
 Arranging a list in ascending or descending order
 
-ex: list = [3, 7, 21, 0, 5, 67]
-def sort():
-   list.sort()
-   print(list)
+`ex: list = [3, 7, 21, 0, 5, 67]`
+`def sort():`
+   `list.sort()`
+   `print(list)`
 
 
 
