@@ -163,6 +163,8 @@ When a process operates independently of other processes
 When you click a link on a web page, submit a form, or run a search, the browser sends an HTTP Request to the server.
 
 ex: 
+contactus page
+
 `        <form action="https://formsubmit.co/bettanetwork123@gmail.com" method="POST">
 
             <label for="fname">First Name</label>
@@ -246,6 +248,7 @@ ex: Palindrome.py, Fibonacci.py
 Blueprint of data and functions
 
 ex:
+
 `class Palindrome:`
 
 
@@ -254,13 +257,11 @@ ex:
 Characteristics of the class that distinguish it from other classes
 
 ex: 
+
 `class Palindrome:`
-    `# palindrome initializer method`
     `def __init__(self, candidate):`
-        `# input values`
         `self._candidate = candidate  # input string`
         `self._length = len(candidate)  # input length`
-        `# analysis values`
         `self._is_a_palindrome = False  # initialize status`
         `self._az09 = re.sub(r'[^a-zA-Z0-9]', '', self._candidate)  # alpha numeric characters`
         `self._analysis = []  # array of tests`
@@ -275,8 +276,8 @@ Person’s attributes -> age, name, height
 Specifies how an object will be used
 
 ex: 
+
 `def __init__(self, candidate):`
-   `# input values`
    `self._candidate = candidate  # input string`
 
 
@@ -285,6 +286,7 @@ ex:
 Collection data structure that has multiple attributes
 
 ex: 
+
 `list = [1, 3, 9, 5, 4, 6, 7, 8, 2]`
 
 
@@ -293,6 +295,7 @@ ex:
 Performs operations in databases - Create, Read, Update, Delete
 
 ex: 
+
 `@app_crud.route('/create/', methods=["POST"])
 def create():
     """gets data from form and add it to Users table"""
@@ -306,8 +309,6 @@ def create():
         po.create()
     return redirect(url_for('crud.crud'))
 
-
-# CRUD read
 @app_crud.route('/read/', methods=["POST"])
 def read():
     """gets userid from form and obtains corresponding data from Users table"""
@@ -319,8 +320,6 @@ def read():
             table = [po.read()]  # placed in list for easier/consistent use within HTML
     return render_template("crud.html", table=table)
 
-
-# CRUD update
 @app_crud.route('/update/', methods=["POST"])
 def update():
     """gets userid and name from form and filters and then data in  Users table"""
@@ -332,8 +331,6 @@ def update():
             po.update(name)
     return redirect(url_for('crud.crud'))
 
-
-# CRUD delete
 @app_crud.route('/delete/', methods=["POST"])
 def delete():
     """gets userid from form delete corresponding record from Users table"""
@@ -351,7 +348,9 @@ Crud.html, attendance.html, search.html
 ## Sort
 Arranging a list in ascending or descending order
 
-ex: list = [3, 7, 21, 0, 5, 67]
+ex: 
+
+list = [3, 7, 21, 0, 5, 67]
 def sort():
    list.sort()
    print(list)
@@ -371,34 +370,34 @@ starts in middle, eliminates half, repeat until element is found or all elements
 
 ex:
 
-def binary_search(arr, low, high, x):
+`def binary_search(arr, low, high, x):`
 
-   if high >= low:
+   `if high >= low:`
 
-       mid = (high + low) // 2
+       `mid = (high + low) // 2`
 
-       if arr[mid] == x:
-           return mid
+       `if arr[mid] == x:`
+           `return mid`
 
-       elif arr[mid] > x:
-           return binary_search(arr, low, mid - 1, x)
+       `elif arr[mid] > x:`
+           `return binary_search(arr, low, mid - 1, x)`
 
-       else:
-           return binary_search(arr, mid + 1, high, x)
+       `else:`
+           `return binary_search(arr, mid + 1, high, x)`
 
-   else:
-       return -1
+   `else:`
+       `return -1`
 
 
-arr = [2, 3, 4, 10, 40]
-x = 3
+`arr = [2, 3, 4, 10, 40]`
+`x = 3`
 
-result = binary_search(arr, 0, len(arr) - 1, x)
+`result = binary_search(arr, 0, len(arr) - 1, x)`
 
-if result != -1:
-   print("Element is present at index", str(result))
-else:
-   print("Element is not present in array")
+`if result != -1:`
+   `print("Element is present at index", str(result))`
+`else:`
+   `print("Element is not present in array")`
 
-if __name__ == "__main__":
-   result
+`if __name__ == "__main__":`
+   `result`
