@@ -1,7 +1,7 @@
 # Vocabulary
 
 ## Binary
-Usage of digits 1s and 0s to store data. The binary number 1010 is 10 in decimal
+Usage of digits 1s and 0s to store data. ex: The binary number 1010 is 10 in decimal
 
 ## Hexadecimal
 Base 16 system used to simplify representation of binary
