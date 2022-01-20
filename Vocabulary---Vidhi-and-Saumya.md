@@ -6,10 +6,13 @@ Usage of digits 1s and 0s to store data. The binary number 1010 is 10 in decimal
 ## Hexadecimal
 Base 16 system used to simplify representation of binary
 
-`function setConversions(binary) {
-            // DOM assignment to Octal conversion
-            // DOM assignment to Hexadecimal conversion
-            document.getElementById('hexadecimal').value = parseInt(binary, 2).toString(16);`
+`function setConversions(binary) {`
+
+            `// DOM assignment to Octal conversion`
+
+            `// DOM assignment to Hexadecimal conversion`
+
+            `document.getElementById('hexadecimal').value = parseInt(binary, 2).toString(16);`
 
 ![Hexadecimal](https://github.com/arushi10/codefish/blob/main/static/assets/hexadecimal.png)
 
@@ -132,6 +135,30 @@ When a process operates independently of other processes
 ## Request
 When you click a link on a web page, submit a form, or run a search, the browser sends an HTTP Request to the server.
 ex: Form in Contact Us Page
+
+ `<form action="https://formsubmit.co/bettanetwork123@gmail.com" method="POST">`
+
+            `<label for="fname">First Name</label>`
+            `<input type="text" id="fname" name="firstname" placeholder="Your name..">`
+
+            `<label for="lname">Last Name</label>`
+            `<input type="text" id="lname" name="lastname" placeholder="Your last name..">`
+
+            `<label for="country">Country</label>`
+            `<select id="country" name="country">`
+                `<option value="australia">Australia</option>`
+                `<option value="canada">Canada</option>`
+                `<option value="usa">USA</option>`
+            `</select>`
+
+            `<label for="subject">Subject</label>`
+            `<textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>`
+
+            `<input type="submit" value="Submit">`
+
+        `</form>`
+
+    `</div>`
 
 ## Response
 An HTTP response is made by a server to a client. The aim of the response is to provide the client with the resource it requested, or inform the client that the action it requested has been carried out; or else to inform the client that an error occurred in processing its request.
