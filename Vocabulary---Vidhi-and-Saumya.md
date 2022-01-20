@@ -1,6 +1,6 @@
 # Vocabulary
 
-## Binary
+## _Binary_
 Usage of digits 1s and 0s to store data. The binary number 1010 is 10 in decimal
 
 ## Hexadecimal
