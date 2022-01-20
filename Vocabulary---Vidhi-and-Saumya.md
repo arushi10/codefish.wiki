@@ -1,28 +1,28 @@
 # Vocabulary
 
-## _Binary_
+## Binary
 Usage of digits 1s and 0s to store data. The binary number 1010 is 10 in decimal
 
-## _Hexadecimal_
+## Hexadecimal
 Base 16 system used to simplify representation of binary
 ![Hexadecimal](https://github.com/arushi10/codefish/blob/main/static/assets/hexadecimal.png)
 
-##_ Bit_
+## Bit
 Binary Digit - Smallest increment of data on a computer
 ![Bit](https://github.com/arushi10/codefish/blob/main/static/assets/bit.png)
 
-## _Nibble_
+## Nibble
 4 bits
 ![Nibble](https://github.com/arushi10/codefish/blob/main/static/assets/nibble.png)
 
-## _Byte_
+## Byte
 8 bits -> basic unit of computer storage and processing
 ![Byte](https://github.com/arushi10/codefish/blob/main/static/assets/nibble.png)
 
-## _Metadata_
+## Metadata
 Data describing data. RGB Lab (descriptions of the image data)
 
-## _Data Abstraction_
+## Data Abstraction
 Reduction of complexity that focuses on main idea. Ex: a variable is an abstraction in a program that holds value
 
 ## Lossless Compression
