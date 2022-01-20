@@ -1,12 +1,16 @@
 # Vocabulary
 
 ## Binary
-Usage of digits 1s and 0s to store data. ex: The binary number 1010 is 10 in decimal
+Usage of digits 1s and 0s to store data.
+
+ex: The binary number 1010 is 10 in decimal
 
 ## Hexadecimal
 Base 16 system used to simplify representation of binary
 
 ![Hexadecimal](https://github.com/arushi10/codefish/blob/main/static/assets/hexadecimal.png)
+
+`document.getElementById('hexadecimal').innerHTML = parseInt(binary, 2).toString(16);`
 
 ## Bit
 Binary Digit - Smallest increment of data on a computer
@@ -25,10 +29,25 @@ Binary Digit - Smallest increment of data on a computer
 
 ## Metadata
 Data describing data. 
-ex. [RGB](https://github.com/VidhiKulkarni/codefish/tree/main/templates/rgb)
+ex. 
+`img_list = [
+            {'source': "Peter Carolin", 'label': "Lassen Volcano", 'file': "lassen-volcano-256.jpg"},
+            {'source': "iconsdb.com", 'label': "Black square", 'file': "black-square-16.png"},
+            {'source': "iconsdb.com", 'label': "Red square", 'file': "red-square-16.png"},
+            {'source': "iconsdb.com", 'label': "Green square", 'file': "green-square-16.png"},
+            {'source': "iconsdb.com", 'label': "Blue square", 'file': "blue-square-16.jpg"},
+            {'source': "iconsdb.com", 'label': "White square", 'file': "white-square-16.png"},
+        ]`
+
+[RGB](https://github.com/VidhiKulkarni/codefish/tree/main/templates/rgb)
+
 
 ## Data Abstraction
-Reduction of complexity that focuses on main idea. Ex: a variable is an abstraction in a program that holds value
+Reduction of complexity that focuses on main idea.
+
+Ex: a variable is an abstraction in a program that holds value
+
+`hori_flippedImage = img_reference.transpose(Image.FLIP_LEFT_RIGHT)`
 
 ## Lossless Compression
 Lossless → reconstruction of data after compression
@@ -82,18 +101,23 @@ The browser = application → http is anything in the browser
 ## GET
 Makes database queries that do not involve updating on the server side
 
+`@app.route('/weather', methods=['GET', 'POST'])`
+
 ![GET](https://github.com/arushi10/codefish/blob/main/static/assets/Post.png)
 
 ## POST
 Diagnostic testing sequence that a computer runs to determine if necessary hardware are working correctly
+
+`@app.route('/weather', methods=['GET', 'POST'])`
 
 ![POST](https://github.com/arushi10/codefish/blob/main/static/assets/Post.png)
 
 ## Library
 List of items that can be referenced in the programming code
 
-EX: import random
-number = random.randint(1, 100)
+EX: 
+`import random`
+`number = random.randint(1, 100)`
 
 ## Dependencies
 Essential piece of code that is vital for code to work
@@ -103,7 +127,8 @@ EX: Need main.py file to run routed pages on the website
 ## Import
 Bring a file from one program into the one you are using
 
-EX: import random
+EX: 
+`import random`
 
 ## Web API
 (application programming interface) used for building and integrating application software
@@ -117,7 +142,18 @@ Representational State Transfer, Client is sending request to server, server is 
 
 ## FETCH
 Retrieval of data by software program, script, or hardware device
+
+`fetch('/crud/search/term/', {
+                method: "POST",
+                credentials: "include",
+                body: JSON.stringify(body),
+                cache: "no-cache",
+                headers: new Headers({
+                    "content-type": "application/json"
+                })`
+
 ![Fetch](https://github.com/VidhiKulkarni/codefish/blob/main/static/assets/saumya_images/Fetch.JPG)
+
 
 ## Async
 When a process operates independently of other processes
@@ -125,7 +161,29 @@ When a process operates independently of other processes
 
 ## Request
 When you click a link on a web page, submit a form, or run a search, the browser sends an HTTP Request to the server.
-ex: Form in Contact Us Page
+
+ex: 
+`        <form action="https://formsubmit.co/bettanetwork123@gmail.com" method="POST">
+
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+            <label for="country">Country</label>
+            <select id="country" name="country">
+                <option value="australia">Australia</option>
+                <option value="canada">Canada</option>
+                <option value="usa">USA</option>
+            </select>
+
+            <label for="subject">Subject</label>
+            <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+
+            <input type="submit" value="Submit">
+
+        </form>`
 
 ## Response
 An HTTP response is made by a server to a client. The aim of the response is to provide the client with the resource it requested, or inform the client that the action it requested has been carried out; or else to inform the client that an error occurred in processing its request.
@@ -187,37 +245,106 @@ ex: Palindrome.py, Fibonacci.py
 ## Class
 Blueprint of data and functions
 
-ex: class Palindrome:
+ex:
+`class Palindrome:`
 
 
 
 ## Attribute
 Characteristics of the class that distinguish it from other classes
 
-ex: Person’s attributes -> age, name, height
+ex: 
+`class Palindrome:`
+    `# palindrome initializer method`
+    `def __init__(self, candidate):`
+        `# input values`
+        `self._candidate = candidate  # input string`
+        `self._length = len(candidate)  # input length`
+        `# analysis values`
+        `self._is_a_palindrome = False  # initialize status`
+        `self._az09 = re.sub(r'[^a-zA-Z0-9]', '', self._candidate)  # alpha numeric characters`
+        `self._analysis = []  # array of tests`
+        `self._tests = 0  # counter of tests performed`
+
+
+Person’s attributes -> age, name, height
 
 
 
 ## Method
 Specifies how an object will be used
 
-ex: def __init__(self, candidate):
-   # input values
-   self._candidate = candidate  # input string
+ex: 
+`def __init__(self, candidate):`
+   `# input values`
+   `self._candidate = candidate  # input string`
 
 
 
 ## Object
 Collection data structure that has multiple attributes
 
-ex: list = [1, 3, 9, 5, 4, 6, 7, 8, 2]
+ex: 
+`list = [1, 3, 9, 5, 4, 6, 7, 8, 2]`
 
 
 
 ## CRUD
 Performs operations in databases - Create, Read, Update, Delete
 
-ex: Crud.html, attendance.html, search.html
+ex: 
+`@app_crud.route('/create/', methods=["POST"])
+def create():
+    """gets data from form and add it to Users table"""
+    if request.form:
+        po = Users(
+            request.form.get("name"),
+            request.form.get("email"),
+            request.form.get("password"),
+            request.form.get("phone")
+        )
+        po.create()
+    return redirect(url_for('crud.crud'))
+
+
+# CRUD read
+@app_crud.route('/read/', methods=["POST"])
+def read():
+    """gets userid from form and obtains corresponding data from Users table"""
+    table = []
+    if request.form:
+        userid = request.form.get("userid")
+        po = user_by_id(userid)
+        if po is not None:
+            table = [po.read()]  # placed in list for easier/consistent use within HTML
+    return render_template("crud.html", table=table)
+
+
+# CRUD update
+@app_crud.route('/update/', methods=["POST"])
+def update():
+    """gets userid and name from form and filters and then data in  Users table"""
+    if request.form:
+        userid = request.form.get("userid")
+        name = request.form.get("name")
+        po = user_by_id(userid)
+        if po is not None:
+            po.update(name)
+    return redirect(url_for('crud.crud'))
+
+
+# CRUD delete
+@app_crud.route('/delete/', methods=["POST"])
+def delete():
+    """gets userid from form delete corresponding record from Users table"""
+    if request.form:
+        userid = request.form.get("userid")
+        po = user_by_id(userid)
+        if po is not None:
+            po.delete()
+    return redirect(url_for('crud.crud'))`
+
+Crud.html, attendance.html, search.html
 
 
 
