@@ -24,7 +24,9 @@ Data describing data. RGB Lab (descriptions of the image data)
 
 ## Data Abstraction
 Reduction of complexity that focuses on main idea. Ex: a variable is an abstraction in a program that holds value
+
 ` var imageType = 0; // 0 is color, 1 is gray
+
   var imageBType = 0; // 0 is color, 1 is blurred
 `
 
