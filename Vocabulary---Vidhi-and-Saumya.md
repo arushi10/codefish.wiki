@@ -7,11 +7,8 @@ Usage of digits 1s and 0s to store data. The binary number 1010 is 10 in decimal
 Base 16 system used to simplify representation of binary
 
 `function setConversions(binary) {`
-
             `// DOM assignment to Octal conversion`
-
             `// DOM assignment to Hexadecimal conversion`
-
             `document.getElementById('hexadecimal').value = parseInt(binary, 2).toString(16);`
 
 ![Hexadecimal](https://github.com/arushi10/codefish/blob/main/static/assets/hexadecimal.png)
