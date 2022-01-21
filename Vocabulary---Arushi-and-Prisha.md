@@ -27,6 +27,9 @@ Binary Digit - Smallest increment of data on a computer
 
 ![Byte](https://github.com/arushi10/codefish/blob/main/static/assets/nibble.png)
 
+## Data
+Information taken from a program or function
+
 ## Metadata
 Data describing data. 
 ex. 
