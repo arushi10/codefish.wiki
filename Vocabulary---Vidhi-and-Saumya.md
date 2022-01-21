@@ -31,6 +31,8 @@ Binary Digit - Smallest increment of data on a computer
 ## Metadata
 Data describing data. RGB Lab (descriptions of the image data)
 
+`img_list = [ {'source': "Peter Carolin", 'label': "Lassen Volcano", 'file': "lassen-volcano-256.jpg"}, {'source': "iconsdb.com", 'label': "Black square", 'file': "black-square-16.png"}, {'source': "iconsdb.com", 'label': "Red square", 'file': "red-square-16.png"}, {'source': "iconsdb.com", 'label': "Green square", 'file': "green-square-16.png"}, {'source': "iconsdb.com", 'label': "Blue square", 'file': "blue-square-16.jpg"}, {'source': "iconsdb.com", 'label': "White square", 'file': "white-square-16.png"}, ]`
+
 ![metadataexamples](https://github.com/arushi10/codefish/blob/main/static/assets/saumya_images/metadata.png)
 
 
@@ -94,9 +96,13 @@ Makes database queries that do not involve updating on the server side
 
 ![GET](https://github.com/arushi10/codefish/blob/main/static/assets/Post.png)
 
+`@app.route('/weather', methods=['GET', 'POST'])`
+
 ## POST
 Diagnostic testing sequence that a computer runs to determine if necessary hardware are working correctly
 ![POST](https://github.com/arushi10/codefish/blob/main/static/assets/Post.png)
+
+`@app.route('/weather', methods=['GET', 'POST'])`
 
 ## Library
 List of items that can be referenced in the programming code
@@ -126,6 +132,9 @@ Representational State Transfer, Client is sending request to server, server is 
 
 ## FETCH
 Retrieval of data by software program, script, or hardware device
+
+`fetch('/crud/search/term/', { method: "POST", credentials: "include", body: JSON.stringify(body), cache: "no-cache", headers: new Headers({ "content-type": "application/json" })`
+
 ![Fetch](https://github.com/VidhiKulkarni/codefish/blob/main/static/assets/saumya_images/Fetch.JPG)
 
 ## Async
@@ -226,6 +235,8 @@ Blueprint of data and functions
 ## Attribute
 Characteristics of the class that distinguish it from other classes
 
+`class Palindrome: def __init__(self, candidate): self._candidate = candidate # input string self._length = len(candidate) # input length self._is_a_palindrome = False # initialize status self._az09 = re.sub(r'[^a-zA-Z0-9]', '', self._candidate) # alpha numeric characters self._analysis = [] # array of tests self._tests = 0 # counter of tests performed`
+
 ex: Person’s attributes -> age, name, height
 
 
@@ -248,6 +259,14 @@ Collection data structure that has multiple attributes
 
 ## CRUD
 Performs operations in databases - Create, Read, Update, Delete
+
+`@app_crud.route('/create/', methods=["POST"]) def create(): """gets data from form and add it to Users table""" if request.form: po = Users( request.form.get("name"), request.form.get("email"), request.form.get("password"), request.form.get("phone") ) po.create() return redirect(url_for('crud.crud'))`
+
+`@app_crud.route('/read/', methods=["POST"]) def read(): """gets userid from form and obtains corresponding data from Users table""" table = [] if request.form: userid = request.form.get("userid") po = user_by_id(userid) if po is not None: table = [po.read()] # placed in list for easier/consistent use within HTML return render_template("crud.html", table=table)`
+
+`@app_crud.route('/update/', methods=["POST"]) def update(): """gets userid and name from form and filters and then data in Users table""" if request.form: userid = request.form.get("userid") name = request.form.get("name") po = user_by_id(userid) if po is not None: po.update(name) return redirect(url_for('crud.crud'))`
+
+`@app_crud.route('/delete/', methods=["POST"]) def delete(): """gets userid from form delete corresponding record from Users table""" if request.form: userid = request.form.get("userid") po = user_by_id(userid) if po is not None: po.delete() return redirect(url_for('crud.crud'))`
 
 ex: Crud.html, attendance.html, search.html
 
