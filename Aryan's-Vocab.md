@@ -13,7 +13,7 @@ A unit of data memory that is about 8 bits or 2 nibbles. Again this is considere
 
  **Lossless/Lossy Compression**
 Lossy compression is one form of data compression where the size of the file is reduced by getting rid of data inside. Lossless is a class of data compression algorithms that allows the original data to be recreated after it was compressed. A common example of this is the images we use in IntelliJ. When we drag a png image is compressed and is transferred into our program/ web design, however often data is lost but thanks to lossy/lossless compression this data is mostly restored.
-
+![lossless](https://github.com/VidhiKulkarni/codefish/blob/main/images/vocab.JPG)
 **Metadata**
 Metadata is information about a certain item's content like an image, the metadata would be its size, color, etc. It’s primarily data on the front end that provides a certain level of data like image formatting.
 
