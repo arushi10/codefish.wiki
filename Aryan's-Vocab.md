@@ -91,3 +91,11 @@ List arrangement in order which supports the linear search
 **Blueprints**
 High-level plan of development idea in a high level of detail prior to programming the actual technical. It is simply a template that is an extension and can be connected to the development of programs. 
 
+**Library**
+Library of code reference to be used
+
+**Import**
+Will "import" file into your project
+
+**Dependencies**
+Needed parts of code in the program
