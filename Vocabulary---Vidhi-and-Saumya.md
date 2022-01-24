@@ -18,14 +18,17 @@ Base 16 system used to simplify representation of binary
 
 ## Bit
 Binary Digit - Smallest increment of data on a computer
+
 ![Bit](https://github.com/arushi10/codefish/blob/main/static/assets/bit.png)
 
 ## Nibble
 4 bits
+
 ![Nibble](https://github.com/arushi10/codefish/blob/main/static/assets/nibble.png)
 
 ## Byte
 8 bits -> basic unit of computer storage and processing
+
 ![Byte](https://github.com/arushi10/codefish/blob/main/static/assets/nibble.png)
 
 ## Metadata
@@ -43,10 +46,13 @@ Reduction of complexity that focuses on main idea. Ex: a variable is an abstract
 
 ## Lossless Compression
 Lossless → reconstruction of data after compression
+
+
 ![Lossless](https://github.com/arushi10/codefish/blob/main/static/assets/loseless.png)
 
 ## Lossy Compression
 Lossy compression = losing data → Reduced bits in file
+
 ![Lossy](https://github.com/arushi10/codefish/blob/main/static/assets/lossy.png)
 
 EX:
@@ -59,19 +65,24 @@ Music file → too high?
 
 ## Computer Network
 A connection of devices that are capable of computing data. They send and share information with each other.
+
 ![Computer Network](https://github.com/arushi10/codefish/blob/main/static/assets/computer_network.png)
 
 ## Parallel Computing
 A computational model where the program is broken into smaller operations, some at the same. Schedules tasks to execute at the same time. Done on the same computer. Comparing efficiency of solutions: done by comparing time it takes to perform the same set task
+
 ![Parallel Computing](https://github.com/arushi10/codefish/blob/main/static/assets/parallel_computing.png)
 
 ## Distributed Computing
 Distributed computing is the technique of linking together multiple computer servers over a network into a cluster, to share data and to coordinate processing power. It  consists of multiple software components that are on multiple computers, but run as a single system.
+
 ![Distributed Computing](https://github.com/arushi10/codefish/blob/main/static/assets/distributed_computing.png)
+
 ![distrib](https://github.com/arushi10/codefish/blob/main/static/assets/saumya_images/distributedcomputing.JPG)
 
 ## Protocol
 An established set of rules that determines how data is transmitted across a network
+
 ![Protocol](https://github.com/arushi10/codefish/blob/main/static/assets/Protocol.png)
 
 ## TCP/IP
@@ -82,6 +93,7 @@ Several protocols in the link/network access layer (includes ethernet, wifi, etc
 Several protocols in transport/application layer (includes TCP, UDP, HTTP)
 Protocols meet at internet layer, which involves IP
 Last layer is network access: focuses on hardware, ethernet cables, and network interface cards (with each network interface)
+
 ![TCPIP](https://github.com/arushi10/codefish/blob/main/static/assets/TCPIP.png)
 
 ## HTTP
@@ -89,6 +101,7 @@ DNS (Domain Name System) → begins with “https://”
 The browser = application → http is anything in the browser
 
 2 major things are happening when you type into a browser: you’re making a request and you’re expecting a response
+
 ![HTTP](https://github.com/arushi10/codefish/blob/main/static/assets/Http.jpg)
 
 ## GET
@@ -100,6 +113,7 @@ Makes database queries that do not involve updating on the server side
 
 ## POST
 Diagnostic testing sequence that a computer runs to determine if necessary hardware are working correctly
+
 ![POST](https://github.com/arushi10/codefish/blob/main/static/assets/Post.png)
 
 `@app.route('/weather', methods=['GET', 'POST'])`
@@ -139,6 +153,7 @@ Retrieval of data by software program, script, or hardware device
 
 ## Async
 When a process operates independently of other processes
+
 ![async](https://github.com/VidhiKulkarni/codefish/blob/main/static/assets/saumya_images/async.JPG)
 
 ## Request
@@ -171,6 +186,7 @@ ex: Form in Contact Us Page
 
 ## Response
 An HTTP response is made by a server to a client. The aim of the response is to provide the client with the resource it requested, or inform the client that the action it requested has been carried out; or else to inform the client that an error occurred in processing its request.
+
 ![response](https://github.com/VidhiKulkarni/codefish/blob/main/static/assets/saumya_images/response.JPG)
 
 ## Blueprints
@@ -181,6 +197,7 @@ ex: main.py, app_vidhi.py, app_prisha.py, app_saumya.py, app_arushi.py
 
 ## MVC
 Model, View, Control - Model is the database you are taking data from, View is the data you are viewing (the place where you type values => goes to control), and Control refreshes the page and makes sure page has new users inputted. 
+
 ![MVC](https://github.com/VidhiKulkarni/codefish/blob/main/static/assets/saumya_images/MVC.JPG)
 
 ## Code Sequence
@@ -286,6 +303,7 @@ Arranging a list in ascending or descending order
 starts at one side of list, goes through term indices in order
 
 ex:
+
 ![LinearSearch](https://github.com/VidhiKulkarni/codefish/blob/database/static/assets/Linear-Search.png)
 
 
