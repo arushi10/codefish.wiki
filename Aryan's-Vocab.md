@@ -1,5 +1,5 @@
 ##**Binary/Hexadecimal**
-In computing is made of 0’s and 1’s for programming, with the lowest digit being a bit with 8 of them in a byte. Hexidecimal is essentially a group of 4 bits
+Computing is made of 0’s and 1’s for programming, with the lowest digit being a bit with 8 of them in a byte. Hexidecimal is essentially a group of 4 bits
 
 ##**Bit**
 Is a binary digit and is the most basic unit of data in computing 
