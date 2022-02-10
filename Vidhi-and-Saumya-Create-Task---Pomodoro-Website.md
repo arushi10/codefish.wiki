@@ -13,10 +13,12 @@
 |Iteration|   |
 |Purpose|   |
 |Program Code Segment|   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+|List|   |
+|Data has been stored in this list|   |
+|COllection Type|   |
+|List being used|   |
+|Student-developed algorithm/procedure|   |
+|Procedure|   |
+|Parameter|   |
+|Algorithm|   |
+|Argument(s)|   |
