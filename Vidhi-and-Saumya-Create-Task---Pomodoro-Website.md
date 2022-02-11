@@ -26,3 +26,11 @@
 |Parameter|   |
 |Algorithm|   |
 |Argument(s)|   |
+
+
+How we're going to meet the requirements for the written part:
+## -->
+## -->
+## -->
+## -->
+## -->
