@@ -18,4 +18,4 @@ Selection: Return different outputs based on the checkboxes checked.
 
 Iteration: Regenerate the test, so people can take it again. 
 
-Database: Store questions and answers as tables. The primary key is question number and answer number. 
+Database: Store questions and answers as tables. The primary key is question number and answer number. Create a test table that generates a quiz, but does not randomize. 
