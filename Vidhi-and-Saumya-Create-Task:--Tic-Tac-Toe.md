@@ -1,4 +1,4 @@
-# Tic Tac Toe Create Task
+# Tic-Tac-Toe Create Task
 
 ### Purpose of our Project: The purpose of our Create Task is to simulate a modified version of the Tic-Tac-Toe game.
 
