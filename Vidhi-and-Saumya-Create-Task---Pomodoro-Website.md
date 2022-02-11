@@ -8,7 +8,7 @@
 #### We plan to make it as easy as possible to contact us.
 
 | Row Description | CB Requirements | How our program meets this requirement |
-| ------------- | ------------- |
+| --------------- | --------------- | -------------------------------------- |
 | Row 1 - Program Purpose and Function | Input, Output, Program Functionality | Input: Our program will take multiple inputs from the user. The first input will be the user's name, which the program will use to greet the user. The next input will be the difficulty level of the game either easy, medium, or hard. The last input will be to ask the user which character they would like to play as in the game either "X", "O", or a triangular character in harder levels. |
 |Program Functionality|   |
 |Output| The program will run a timer based on the number of minutes the user inputs. If the user chooses to play music, the website will connect to Spotify and play a study music playlist. The user’s information will be sent in the form of an email.|
