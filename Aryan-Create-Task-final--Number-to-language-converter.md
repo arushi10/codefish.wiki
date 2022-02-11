@@ -7,7 +7,7 @@ I often need help sometimes to convert a number to the language and people of al
 **Data Abstraction**
 
 
-Instead of hard coding and using a string, I am going to use a GOOGLE TRANSLATE API that holds multiple languages and can translate from number input. My program will use the JSON of the API. It will use an iteration of if statements which will check the integer value the user inputted and will match with the string output that has the correct index value on the JSON.
+Instead of hard coding and using a string, I am going to use a TRANSLATE API(https://www.npmjs.com/package/multilingual-number-to-words) that holds multiple Indian languages and can translate from number input. My program will use the JSON of the API. It will use an iteration of if statements which will check the integer value the user inputted and will match with the string output that has the correct index value on the JSON.
 
 
 **Managing Complexity**
