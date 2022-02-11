@@ -2,8 +2,7 @@
 
 ### Purpose of our Project: The purpose of our Create Task is to simulate a modified version of the Tic-Tac-Toe game.
 
-## Description of Project: 
-#### 
+#### Description of Project: As a society, we've all been accustomed to tic-tac-toe. Most of us grew up with it and for generations, it has stood as a very popular cultural game. In our create task, we wanted to build off of this idea but make it more complex and divide it up into levels for user convenience. We hope that it is a fun way to spend time off.
 
 #### We plan to make it as easy as possible to contact us.
 
