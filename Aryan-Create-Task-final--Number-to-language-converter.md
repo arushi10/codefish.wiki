@@ -6,7 +6,9 @@ I often need help sometimes to convert a number to the language and people of al
 
 **Data Abstraction**
 
-I am going to create an array that will hold values for example: {uno, dos, tres} I will be indexing these Arrays. JavaScript arrays are zero-indexed so this means the first element of an array is at index 0, and the last element is at the index value equal to the value of the array's length property minus 1. This is how my data will be stored as it will use indexes for each of the values. To implement this data usage in my code every time the user enters a value it will use that value and run a for loop over and if statement to check every index value in the array that is entered.
+
+Instead of hard coding and using a string, I am going to use a GOOGLE TRANSLATE API that holds multiple languages and can translate from number input. My program will use the JSON of the API. It will use an iteration of if statements which will check the integer value the user inputted and will match with the string output that has the correct index value on the JSON.
+
 
 **Managing Complexity**
 
