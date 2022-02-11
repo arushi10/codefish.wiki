@@ -1,16 +1,18 @@
+**Computer Science Quiz**
+
 Program Purpose: Create a multiple-choice quiz to test a student's computer science knowledge. 
 
 Input: Checkboxes (only one checkbox can be checked per question). Submit button at the end of the quiz. 
 
-Output: Display "correct" or "incorrect" based on which checkbox the user selected. Create a variable called "score" that stores the student's total score for that round.
+Output: Display the text "correct" or "incorrect" based on which checkbox the user selected. Create a variable called "score" that temporarily stores the student's total score for that round.
 
-Lists: Stores different questions and answers when querying from database.
+Lists: Stores different questions and answers when querying from database. The rows in the database will be represented as lists in the program.  
 
-Procedure: Randomize the question order.  
+Procedure: Randomize the question order. Return "correct" or "incorrect" based on checkbox selected.   
 
 Parameters: The checkboxes that the user selected.
 
-Sequencing: The steps of the algorithm are retrieve and display questions from database, user input (checkbox), procedure that gets answers from database, and results.
+Sequencing: The steps of the algorithm are retrieve and display questions from database in a randomized order, user input (checkbox), procedure that gets answers from database, and return quiz score.
 
 Selection: Return different outputs based on the checkboxes checked. 
 
