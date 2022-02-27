@@ -2,5 +2,5 @@
 
 | Row Description | CB Requirements | How our program meets this requirement | Pictures |
 | --------------- | --------------- | -------------------------------------- |----------|
-|Program Purpose and Function | Input, Output, Program Functionality | Purpose: The purpose of our project is to make a modified Tic Tac Toe game with various levels in order to entertain users. | |
+| Program Purpose and Function | Input, Output, Program Functionality | * **Purpose:** The purpose of our project is to make a modified Tic Tac Toe game with various levels in order to entertain users. * **Functionality:** The program will display a gameboard with both rows and columns. The user is first prompted for their name and the program greets the user. The player places an "O" character and the computer places an "X" character by clicking somewhere on the gameboard. The player can play in an easy level (3 x 3 board) or a hard level (5 x 5 board). The scores are recorded for the player in the top left of the screen. If a three in a row is found, the user is told if they have won or lost. If the user wins, a message and gameboard with a blue background appear. If the user loses, a message and gameboard with an orange background appear. If there is a tie, a message and gameboard with a purple background appear. | |
  
