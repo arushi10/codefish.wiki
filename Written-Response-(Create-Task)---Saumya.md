@@ -8,7 +8,7 @@ Inputs/Outputs: We have users able to put in their names, click on grids to play
 3B:
 Two program code segments:
 
-![3Bp1](static/assets/saumya_images/3B(1).JPG)
+![3Bp1](https://github.com/arushi10/codefish/blob/e7d48d8cdb5de8ded15cdb0ce52739b7cc99d048/static/assets/saumya_images/3B(1).JPG)
 ![3Bp2](static/assets/saumya_images/3B(2).JPG)
 
 This winCombos list shows how data has been stored in a list because winCombos represents all the possible combinations to win.
