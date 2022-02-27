@@ -13,4 +13,4 @@
 10. [Service config](https://github.com/arushi10/codefish/wiki/Serviceconfig)
 11. [Vocabulary - Vidhi and Saumya](https://github.com/arushi10/codefish/wiki/Vocabulary---Vidhi-and-Saumya)
 12. [Vocabulary - Arushi and Prisha](https://github.com/arushi10/codefish/wiki/Vocabulary---Arushi-and-Prisha)
-13. [Create Task Written Response - Saumya] (https://github.com/arushi10/codefish/wiki/Written-Response-(Create-Task)---Saumya)
+13. [Create Task Written Response - Saumya](https://github.com/arushi10/codefish/wiki/Written-Response-(Create-Task)---Saumya)
