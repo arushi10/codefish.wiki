@@ -24,11 +24,37 @@ The WinCombos lists manage complexity because it allows the program to compare w
 
 ![3Bp1](https://github.com/arushi10/codefish/blob/main/static/assets/vidhi_images/checktie.PNG)
 
-One of the procedures we wrote was the CheckTie procedure. The procedure's goal is to check whether there has been a tie between the two players. The procedure starts by checking if there are any empty squares. If there are no empty squares, this means there has been tie between both players. If there are no empty squres, the program iterates through each box on the gameboard (i) which is also the parameter. It turns each of these boxes purple (the color for a tie game). It also makes it so that the user can no longer click on the board by making turnclick false, as the game has ended.
+One of the procedures we wrote was the CheckTie procedure. The procedure's goal is to check whether there has been a tie between the two players. The procedure starts by checking if there are any empty squares. If there are no empty squares, this means there has been a tie between both players. If there are no empty squares, the program iterates through each box on the gameboard (i) which is also the parameter. It turns each of these boxes purple (the color for a tie game). It also makes it so that the user can no longer click on the board by making turnclick false, as the game has ended.
 
 ![3Bp1](https://github.com/arushi10/codefish/blob/main/static/assets/vidhi_images/turnclick.PNG)
 
-The CheckTie procedure is called in the turnClick function. In this function, the procedure is called when there is no tie, as shown from the ! before the procedure has been called. If there is no tie, it means that it is the computer's turn to play. This means that the computer looks for empty spaces and places the "X" where there is the best spot.
+The CheckTie procedure is called in the turnClick function. In this function, the procedure is called when there is no tie, as shown from the ! before the procedure has been called. If there is no tie, it means that it is the computer's turn to play. This means that the computer looks for empty spaces and places the "X" where there is the best spot. The parameter for this function is the square parameter.
+
+**Algorithm Implementation:** Sequencing, Selection, and Iteration
+
+![3Bp1](https://github.com/arushi10/codefish/blob/main/static/assets/vidhi_images/checktie.PNG)
+
+This procedure shows iteration because if there are no empty squares detected by the program, the program turns each of the game board squares purple and stops the user from being able to click on the squares. When it is turning the squares purple, it uses a for loop to turn each square purple until the number of squares equals i. If it does not, the loop will keep looping through the code until this condition is met.
+
+This procedure shows selection because there are two possibilities for the outcome of the function. If there are no squares detected by the program, the program turns each of the game board squares purple and stops the user from being able to click on the squares. If there are empty squares detected by the program, these steps are not taken.
+
+This procedure shows sequencing because multiple steps are taken during the procedure, all are taken step by step. The first step that is taken is checking whether or not there are any empty squares. The next step is looping through each of the squares until all squares are purple. The last step is looping through each of the squares until none of them can be clicked on.
+
+**Testing:** two calls to the procedure in 3C and different arguments, conditions, and results
+
+![3Cp3](https://github.com/arushi10/codefish/blob/e7d48d8cdb5de8ded15cdb0ce52739b7cc99d048/static/assets/saumya_images/3D(3).JPG)
+![3Dp1](https://github.com/arushi10/codefish/blob/e7d48d8cdb5de8ded15cdb0ce52739b7cc99d048/static/assets/saumya_images/3D(1).JPG)
+![3Dp2](https://github.com/arushi10/codefish/blob/e7d48d8cdb5de8ded15cdb0ce52739b7cc99d048/static/assets/saumya_images/3D(2).JPG)
+
+The first call checks whether the game has been won, which is the argument. It uses this result to stop the game. The second call compares the entries of the user's characters to the winning combinations. The index and win are the arguments.
+
+The results of the first call: the function checks the indexes of the winCombos list/array and compares it to the indexes that the user has inputted for their character. If the indexes match, and a character has won, the program uses a ternary operator to display a blue grid/message if the user has won and an orange grid/message if the computer has won.
+
+The results of the second call is for the ending of the game. We start by getting the indexes with the win combinations from the WinCombos lists mentioned in 3C. We then check the places that the players have put their characters and compare every spot there is a character with the winning combinations, which it proceeds to loop through. The procedure then identifies which combinations led the user to win and the player that has won (user or computer). It uses a ternary operator to display the winning combo and the player that has won. It returns the gameWon function (displays message and changes background).
+
+
+
+
 
 
 
