@@ -1,6 +1,18 @@
+
+**FINAL PROGRAM**-
+
+
+[Written report](https://docs.google.com/document/d/1Z_rwZvc9t_oZ09yAav4KJ2OXYFVz05k1M8aSrvaAm_k/edit?usp=sharing)
+
+
+
+[Video demonstration](https://www.loom.com/share/cebc26138b754d61968d42481d4593c4)
+
+
+
 **Program purpose and Function**
 
-The program has a simple purpose. To inform the user on the number they want to be informed about. The user can input any random integer they desire into the UI textbox. It will return on the UI where the number is prime, even or odd, and will also give a mathematical fact
+The program has a simple purpose. To inform the user of the number they want to be informed about. The user can input any random integer they desire into the UI textbox. It will return on the UI where the number is prime, even, or odd, and will also give a mathematical fact
  
 
 **Data Abstraction**
@@ -31,9 +43,5 @@ For loop will simplify the code and decrease the number of for loops as iteratio
 
 
 
-FINAL PROGRAM-
 
-
-[Written report](https://docs.google.com/document/d/1Z_rwZvc9t_oZ09yAav4KJ2OXYFVz05k1M8aSrvaAm_k/edit?usp=sharing)
-[Video demonstration](https://www.loom.com/share/cebc26138b754d61968d42481d4593c4)
 
