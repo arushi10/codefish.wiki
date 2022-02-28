@@ -20,5 +20,17 @@ The WinCombos list/array fulfills the program purpose because of how it is used 
 
 The WinCombos lists manage complexity because it allows the program to compare winning indexes and make a judgment whether the player has won, lost, or tied. Without this list, we would not be able to assess which combinations on the board are winning combinations. The program code would also not be able to be written without this list because without it, the program will not know which message to display, which color to change the background, and which player has won.
 
+**Procedural Abstraction:** Procedure with a parameter and show where the program is being called
+
+![3Bp1](https://github.com/arushi10/codefish/blob/main/static/assets/vidhi_images/checktie.PNG)
+
+One of the procedures we wrote was the CheckTie procedure. The procedure's goal is to check whether there has been a tie between the two players. The procedure starts by checking if there are any empty squares. If there are no empty squares, this means there has been tie between both players. If there are no empty squres, the program iterates through each box on the gameboard (i) which is also the parameter. It turns each of these boxes purple (the color for a tie game). It also makes it so that the user can no longer click on the board by making turnclick false, as the game has ended.
+
+![3Bp1](https://github.com/arushi10/codefish/blob/main/static/assets/vidhi_images/turnclick.PNG)
+
+The CheckTie procedure is called in the turnClick function. In this function, the procedure is called when there is no tie, as shown from the ! before the procedure has been called. If there is no tie, it means that it is the computer's turn to play. This means that the computer looks for empty spaces and places the "X" where there is the best spot.
+
+
+
 
  
