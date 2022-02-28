@@ -1,5 +1,5 @@
 ## Vidhi Tic Tac Toe Written Response
-# Video: https://youtu.be/Xy_F5jf8m5w
+## Video: https://youtu.be/Xy_F5jf8m5w
 
 | Row Description | CB Requirements | How our program meets this requirement |
 | --------------- | --------------- | -------------------------------------- |
