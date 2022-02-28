@@ -1,5 +1,7 @@
 [Link to Video](https://drive.google.com/file/d/1HyN55DX2iZLsKuHZHSjRwV4LmbwRt5cQ/view)
 
+[Alternate Video](https://drive.google.com/file/d/10Xnm2--FqZh7b7img4-m4hlo4A1ynbVh/view)
+
 3. a)i. The purpose of the program is to provide students with a quiz as a study tool to asses their knowledge of AP Computer Science Principles.
 3. a)ii. The video demonstrates the user taking the quiz. To input their answer to the question, the user must select either the true or the false button. The program provides them with their score.
 3. a) iii. The input is the button that the user clicks. The output is the score.
