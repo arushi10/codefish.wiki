@@ -7,42 +7,132 @@
 3. a) iii. The input is the button that the user clicks. The output is the score.
 
 3. b) i. 
-var questionArray = ["Question 1", "Question 2", "Question 3", "Question 4", "Question 5"]
+`        const myQuestions = [
+            {
+                question: "In which decade was the Internet first implemented?",
+                answers: {
+                    a: "1940s",
+                    b: "1950s",
+                    c: "1960s",
+                    d: "1980s"
+                },
+                correctAnswer: "c"
+            },
+            {
+                question: "Main circuit board in a computer is:",
+                answers: {
+                    a: "GPU",
+                    b: "father board",
+                    c: "mother board",
+                    d: "CPU"
+                },
+                correctAnswer: "c"
+            },
+            {
+                question: "What is Internet Explorer?",
+                answers: {
+                    a: "website",
+                    b: "person who searches the internet",
+                    c: "red page",
+                    d: "web browser"
+                },
+                correctAnswer: "d"
+            }
+        ];
+`
 
 3. b) ii. 
-document.getElementById("question1").innerHTML = questionArray[0];
-document.getElementById("question2").innerHTML = questionArray[1];
-document.getElementById("question3").innerHTML = questionArray[2];
-document.getElementById("question4").innerHTML = questionArray[3];
-document.getElementById("question5").innerHTML = questionArray[4];
+`generateQuiz(myQuestions, quizContainer, resultsContainer, submitButton);`
 
-3. b) iii. The list is called questionArray
+3. b) iii. The list is called myQuestions
 
 3. b) iv. The list contains the question bank
 
-3. b) v. The list allows the questions to be randomized.
+3. b) v. The list allows the questions to be displayed.
 
 3. c) i.
-function truee(){
-   score = score + 1;
-   window.alert(score);
-}
-function falsee(){
-   score = 0;
-   window.alert(score);
-}
+`       function generateQuiz(questions, quizContainer, resultsContainer, submitButton){
+            function showQuestions(questions, quizContainer){
+                // place to store the output and the answer choices
+                var output = [];
+                var answers;
+
+                // for each question...
+                for(var i=0; i<questions.length; i++){
+
+                    // reset the list of answers
+                    answers = [];
+
+                    // for each answer to this question...
+                    for(letter in questions[i].answers){
+
+                        // ...add an html radio button
+                        answers.push(
+                            '<label>'
+                            + '<input type="radio" name="question'+i+'" value="'+letter+'">'
+                            + letter + ': '
+                            + questions[i].answers[letter]
+                            + '</label>'
+                        );
+                    }
+
+                    // add this question and its answers to the output
+                    output.push(
+                        '<div class="question">' + questions[i].question + '</div>'
+                        + '<div class="answers">' + answers.join('') + '</div>'
+                    );
+                }
+
+                // finally combine our output list into one string of html and put it on the page
+                quizContainer.innerHTML = output.join('');
+            }`
+
+`            function showResults(questions, quizContainer, resultsContainer){
+
+                // gather answer containers from our quiz
+                var answerContainers = quizContainer.querySelectorAll('.answers');
+
+                // keep track of user's answers
+                var userAnswer = '';
+                var score = 0;
+
+                // for each question...
+                for(var i=0; i<questions.length; i++){
+
+                    // find selected answer
+                    userAnswer = (answerContainers[i].querySelector('input[name=question'+i+']:checked')||{}).value;
+
+                    if(userAnswer===questions[i].correctAnswer){
+                        score++;
+
+                        // color the answers green
+                        answerContainers[i].style.color = 'lightgreen';
+                    }
+                    // if answer is wrong or blank
+                    else{
+                        // color the answers red
+                        answerContainers[i].style.color = 'red';
+                    }
+                }
+
+                resultsContainer.innerHTML = score + ' out of ' + questions.length;
+            }`
 
 3. c) ii. 
-<button type="submit" id="truee" onclick="truee()">True</button>
-<button type="submit" id="falsee" onclick="falsee()">False</button>
+`// on submit, show results
+            submitButton.onclick = function(){
+                showResults(questions, quizContainer, resultsContainer);
+            }
+        }
+`
 
-3. c) iii. The procedure adds a point to the score variable if the answer is correct, and displays the score as an alert.
+3. c) iii. The procedure displays the quiz and shows the results.
 
-3. c) iv. The event listener for the algorithm is the submit button. Once the button is clicked, the function either adds 1 to the score variable or keeps the value assigned to the score variable the same (depends on the button clicked)
+3. c) iv. The event listener for the algorithm is the submit button. Once the button is clicked, the showResults function is called.
 
-3. d) i. The call varies based on the button clicked.
+3. d) i. The call varies based on the answer choice button clicked.
 
-3. d) ii.  Each call tests whether the score variable displays the correct value.
+3. d) ii.  Each call tests whether the answer is correct or incorrect.
 
 3. d) iii. The result of the call is the score variable.
 
